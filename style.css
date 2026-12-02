@@ -1,0 +1,101 @@
+
+/* ตั้งค่าพื้นหลังเว็บไซต์ */
+body {
+    font-family: Arial, sans-serif;
+    background: #fff0e5;
+    margin: 0;
+    padding: 30px;
+}
+
+/* ชื่อผู้จัดทำ */
+.student-name {
+    text-align: center;
+    color: #333;
+    font-size: 20px;
+}
+
+/* กล่องฟอร์ม */
+.container {
+    background: white;
+    width: 400px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 5px solid #ff5722;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* หัวข้อฟอร์ม */
+.container h1 {
+    text-align: center;
+    color: #e64a19;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* ข้อความกำกับ */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* ช่องกรอกข้อมูล */
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* ช่องเลือกเพศ */
+.radio-group {
+    margin: 10px 0;
+}
+
+/* ปุ่ม */
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #ff5722;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e64a19;
+}
+
+/* ปุ่มยกเลิก */
+button.reset {
+    background: #777;
+}
+
+button.reset:hover {
+    background: #555;
+}
+
+/* รองรับหน้าจอโทรศัพท์ */
+@media (max-width: 500px) {
+    .container {
+        width: auto;
+        margin: 20px auto;
+    }
+}
